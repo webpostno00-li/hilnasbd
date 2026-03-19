@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday! 🎂</title>
+    <link rel="stylesheet" href="bday.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background-blobs"></div>
+
+    <main class="container">
+        <header class="hero">
+            <h1 class="fade-in">Happy Birthday, Hilinaa! ✨</h1>
+            <p class="subtitle">Another year of being awesome.</p>
+        </header>
+
+        <section class="card letter">
+            <h2>A Special Note ✍️</h2>
+            <p>
+                 Happy 18th Birthday, <br><br>
+               
+
+It’s honestly crazy to think we’ve been friends for three years already. It doesn’t feel that long, but at the same time, we’ve shared so many memories that it feels like I’ve known you forever.
+
+You’ve been such an important part of my life. Through all the conversations, the laughs, and even the random moments, you’ve always been someone I can count on. I really appreciate having you as my best friend.
+
+Watching you grow into the person you are today has been amazing. You’re strong, kind, and real in a way that not many people are, and that’s something I respect a lot about you.
+
+Now you’re 18, starting a whole new chapter in your life. I know there are a lot of things ahead, but I’m sure you’ll handle everything and do great, just like you always do.
+
+No matter what happens or where life takes us, I want you to know that I’ll always be here for you. Our friendship means a lot to me, and it always will.
+
+Enjoy your day—you truly deserve it. Happy birthday again.
+            </p>
+        </section>
+
+
+       <section class="card video-section">
+    <h2>Endless Memories 🎥</h2>
+    <div class="video-row">
+        
+        <div class="video-wrapper no-touch">
+            <video autoplay muted loop playsinline id="birthdayVideo1">
+                <source src="IMG_0711.MOV" type="video/mp4">
+            </video>
+            <p class="video-caption">Forever Moments ✨</p>
+        </div>
+        
+        <div class="video-wrapper no-touch">
+            <video autoplay muted loop playsinline id="birthdayVideo2">
+                <source src="IMG_0712.MOV" type="video/mp4">
+            </video>
+            <p class="video-caption">Always Together 😊</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="card gallery">
+    <h2>The Fab Moments📸</h2>
+    <div class="photo-grid-4">
+        <div class="photo-frame"><img src="photo_1_2026-03-19_13-57-55.jpg" alt="Memory 1"></div>
+        <div class="photo-frame"><img src="photo_2_2026-03-19_13-57-55.jpg" alt="Memory 2"></div>
+        <div class="photo-frame"><img src="photo_3_2026-03-19_13-57-55.jpg" alt="Memory 3"></div>
+        <div class="photo-frame"><img src="photo_4_2026-03-19_13-57-55.jpg" alt="Memory 4"></div>
+    </div>
+</section>
+
+        <footer>
+            <p>Made with ❤️ for your special day</p>
+        </footer>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script>
+        // Burst confetti when page loads
+        window.onload = function() {
+            confetti({ particleCount: 150, spread: 70, origin: { y: 0.6 } });
+        };
+    </script>
+</body>
+</html>
